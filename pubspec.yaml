@@ -1,0 +1,49 @@
+name: pantau_mbg
+description: "A new Flutter project."
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP & Backend
+  pocketbase: ^0.19.0
+
+  # Navigation
+  go_router: ^12.0.0
+
+  # State Management
+  provider: ^6.1.1
+
+  # Utilities
+  image_picker: ^1.0.4
+  google_fonts: ^6.1.0
+  cupertino_icons: ^1.0.8
+  http: ^1.6.0
+  google_generative_ai: ^0.4.7
+  shared_preferences: ^2.5.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/background.png
+    - assets/images/logo_pantau_mbg.png
+
+# KONFIGURASI PEMBUAT IKON (Harus di luar/paling bawah)
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/logo_pantau_mbg.png"
+  min_sdk_android: 21
